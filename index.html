@@ -53,7 +53,7 @@ li.open p{max-height:9em;padding:10px 0}
 </head>
 <body>
 <nav aria-label="Levels">
-<button>Me</button><button>The problem</button><button>Your turn</button><button>What I bring</button><button>OpenSesame</button>
+<button>Me</button><button>The problem</button><button>Your turn</button><button>What I bring</button><button>AI and learning</button><button>OpenSesame</button>
 </nav>
 <main>
 
@@ -61,7 +61,7 @@ li.open p{max-height:9em;padding:10px 0}
 <h1>Hi, I'm Lucas. Play through my sales desk.</h1>
 <p class="big">I'm a finance major with a management minor at Tulane, class of 2028.</p>
 <p>I've played sports my whole life and like to keep busy, and that carries into how I work. What got me into AI at work was a problem I ran into during an internship, so that's where I'll start.</p>
-<p>Five levels, and in level three you're the sales rep.</p>
+<p>Five levels, and in level two you're the sales rep.</p>
 <button class="act main" data-next>Start level 1</button>
 </section>
 
@@ -96,9 +96,15 @@ li.open p{max-height:9em;padding:10px 0}
 </section>
 
 <section>
+<h2>AI lets you learn in reverse</h2>
+<p class="big">Normally you learn something first and then look for a job that fits it. With AI I can start with the job I want, figure out what they look for in people, and then teach myself those skills.</p>
+<p>That's how I started learning SQL. An internship I wanted asked for it, so I had AI build me a plan around a table of my own applications, with visuals because I've always been a visual learner.</p>
+<p>Some people think AI makes you lazy, and it can, but like always it comes down to how people use it.</p>
+</section>
+
+<section>
 <h2>Where OpenSesame fits</h2>
 <p>After college I want to work in product management, likely at a startup or medium size company in fintech or AI. I see that as a stepping stone to spearheading a product team that uses AI to deliver real, trackable value.</p>
-<p>Many people's fear is that AI is going to replace learning because people won't want to learn anymore. I think it lets anybody learn anything, in the style that works for them, and that's what excites me most.</p>
 <p class="big">What draws me to OpenSesame is that you're helping other companies' people learn to work with AI, and your own team does it every day.</p>
 <p>I'd love to learn how you get a tool from one team's idea to something people across the company use.</p>
 </section>
@@ -139,7 +145,7 @@ if(parts.length>2&&parts.at(-1)!==style.sign){style.sign=parts.at(-1);learned.pu
 if(style.extra&&!v.includes('teams of many sizes')){style.extra=false;learned.push('the sentence you cut')}
 $('#sheet').classList.add('ok');$('#approve').disabled=true;
 $('#said').textContent=learned.length?`Approved. The next draft picks up ${learned.join(', ')}.`:'Approved as written. Change something on the next one and watch it carry over.';
-setTimeout(()=>{if(lead<leads.length-1){lead++;show();$('#approve').disabled=false}else $('#said').textContent='All three approved. Level 4 is next.'},1600)};
+setTimeout(()=>{if(lead<leads.length-1){lead++;show();$('#approve').disabled=false}else $('#said').textContent='All three approved. Level 3 is next.'},1600)};
 $('#again').onclick=reset;
 
 document.querySelectorAll('li button').forEach(b=>b.onclick=()=>b.setAttribute('aria-expanded',b.parentElement.classList.toggle('open')));
